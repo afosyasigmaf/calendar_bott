@@ -1,0 +1,7 @@
+aiogram==3.7.0
+apscheduler
+requests
+pytz
+ics
+nest_asyncio
+python-dotenv
